@@ -15,6 +15,7 @@ Welcome to the lrh wiki!
 * [2017-01-13](2017-01-13)
 * [2017-01-22](2017-01-22) (sunday ep, no friday ep)
 * [2017-01-27](2017-01-27) (HWNDU) (Right to Bear Arms)
+* [2017-02-03](2017-02-03) (HWNDU)
 
 --
 
