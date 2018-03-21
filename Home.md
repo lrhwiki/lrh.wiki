@@ -19,6 +19,7 @@ Welcome to the lrh wiki!
 * [2017-02-11](2017-02-11) (MISSING MOST OF THE SHOW)
 * [2017-02-13](2017-02-13) (not an lrh but a zak zyz panel)
 * [2017-02-18](2017-02-18) (HWNDU New Mexico) (saturday) 
+* [2017-02-24](2017-02-24)
 
 --
 
