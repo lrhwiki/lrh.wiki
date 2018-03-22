@@ -6,6 +6,9 @@ Welcome to the lrh wiki!
 
 ## 2016
 * [2016-08-26](2016-08-26) (FLORIDA MAN #1)
+--
+
+* [2016-10-29](2016-10-29) (neuro ep)
 
 --
 
