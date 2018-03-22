@@ -9,6 +9,10 @@ Welcome to the lrh wiki!
 
 --
 
+* [2016-09-03](2016-09-03) (THE NICK EP)
+
+--
+
 * [2016-10-29](2016-10-29) (neuro ep)
 
 --
