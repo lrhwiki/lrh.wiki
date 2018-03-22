@@ -9,6 +9,10 @@ Welcome to the lrh wiki!
 
 --
 
+* [2016-11-25](2016-11-25) (those kids on the shotwell cam)
+
+--
+
 * [2016-12-19](2016-12-19) (LoL only, maybe a couple cl calls)
 * [2016-12-21](2016-12-21) (LoL only, maybe a couple cl calls)
 * [2016-12-23](2016-12-23) (effy calls)
