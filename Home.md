@@ -43,7 +43,7 @@ Welcome to the lrh wiki!
 * [2017-03-04](2017-03-04) (saturday ep? - no ep on the 10th)
 * [2017-03-17](2017-03-17) (show ends early) (no ep on the 24th)
 * [2017-03-31](2017-03-31) (rip shotwell) (no ep on the 7th)
-* [2017-04-14](2017-04-14)
+* [2017-04-14](2017-04-14) (FLORIDA MAN III)
 
 --
 
