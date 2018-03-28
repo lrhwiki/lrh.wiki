@@ -5,6 +5,10 @@ Welcome to the lrh wiki!
 * 4.wav
 
 ## 2016
+* [2016-02-14](2016-02-14) (effy plays guitar)
+
+--
+
 * [2016-08-26](2016-08-26) (FLORIDA MAN #1)
 
 --
