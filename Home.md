@@ -41,6 +41,7 @@ Welcome to the lrh wiki!
 * [2017-02-18](2017-02-18) (HWNDU New Mexico) (saturday) 
 * [2017-02-24](2017-02-24) (dwaine battles demons) (slimer calls the shelter)
 * [2017-03-04](2017-03-04) (saturday ep? - no ep on the 10th)
+---some extra files around this time?!?!?---
 * [2017-03-17](2017-03-17) (show ends early) (no ep on the 24th)
 * [2017-03-31](2017-03-31) (rip shotwell)
 * [2017-04-07](2017-04-07) ?????
