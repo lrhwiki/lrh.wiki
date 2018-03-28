@@ -4,6 +4,9 @@ Welcome to the lrh wiki!
 * 3.1.wav
 * 4.wav
 
+## approx 2004
+* mp3 eps
+
 ## 2016
 * [2016-02-14](2016-02-14) (effy plays guitar)
 
