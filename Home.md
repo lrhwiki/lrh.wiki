@@ -48,7 +48,7 @@ Welcome to the lrh wiki!
 * [2017-03-17](2017-03-17) (show ends early) (no ep on the 24th)
 * [2017-03-31](2017-03-31) (rip shotwell)
 * [2017-04-07](2017-04-07) ?????
-* [2017-04-14](2017-04-14) (FLORIDA MAN III)
+* [2017-04-14](2017-04-14) (FLORIDA MAN III) (I KEEEEL FAGGOTS)
 
 --
 
