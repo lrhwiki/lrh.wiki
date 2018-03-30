@@ -50,7 +50,7 @@ Welcome to the lrh wiki!
 * [2017-04-07](2017-04-07) ?????
 * [2017-04-14](2017-04-14) (FLORIDA MAN III) (I KEEEEL FAGGOTS)
 * [2017-04-21](2017-04-21) (vap/thread rap battle) (glowing mexicans) (shoutout to npk first time viewer)
-* [2017-04-28](2017-04-28)
+* [2017-04-28](2017-04-28) (effy calls)
 
 --
 
