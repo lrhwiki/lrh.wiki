@@ -7,6 +7,9 @@ Welcome to the lrh wiki!
 ## approx 2004
 * mp3 eps
 
+## approx 2008
+* lrh3.mp3 (s3e3?)
+
 ## 2016
 * [2016-02-14](2016-02-14) (effy plays guitar)
 
