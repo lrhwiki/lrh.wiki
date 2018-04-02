@@ -17,7 +17,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 
 --
 
-* [2016-08-26](2016-08-26) (FLORIDA MAN #1) (Al Fontaine)
+* [2016-08-26](2016-08-26) (FLORIDA MAN #1) (Al Fontaine) (hallway hooker) (vending machine)
 
 --
 
