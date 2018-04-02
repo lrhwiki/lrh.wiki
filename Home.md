@@ -17,7 +17,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 
 --
 
-* [2016-08-26](2016-08-26) (FLORIDA MAN #1)
+* [2016-08-26](2016-08-26) (FLORIDA MAN #1) (Al Fontaine)
 
 --
 
@@ -60,10 +60,6 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 --
 
 * [2017-05-19](2017-05-19) (CHAT RAPS)
-
---
-
-* [2017-08-26](2017-08-26) (al fontaine?)
 
 --
 
