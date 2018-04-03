@@ -57,6 +57,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-04-21](2017-04-21) (vap/thread rap battle) (glowing mexicans) (shoutout to npk first time viewer)
 * [2017-04-28](2017-04-28) (effy calls)
 * [2017-04-30](2017-04-30) (sunday) (LoL only)
+* [2017-05-05](2017-05-05) (CHAT RAPS)
 
 --
 
