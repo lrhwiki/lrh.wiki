@@ -59,7 +59,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-04-30](2017-04-30) (sunday) (LoL only)
 * [2017-05-05](2017-05-05) (rap and ascii contest)
 * [2017-05-12](2017-05-12)
-* 519raps.mp4 just the songs <-?
+* [2017-05-19](2017-05-19) (CHAT RAPS)
 
 --
 
