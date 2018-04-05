@@ -21,7 +21,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 
 --
 
-* [2016-09-03](2016-09-03) (THE NICK EP)
+* [2016-09-03](2016-09-03) (fake ruckuz fight) (THE NICK EP)
 
 --
 
