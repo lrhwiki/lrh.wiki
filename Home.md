@@ -25,7 +25,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 
 --
 
-* LRHTEST(35) a debate date?
+* LRHTEST(35) a debate date? oct 19
 
 --
 
