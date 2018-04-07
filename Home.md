@@ -25,6 +25,10 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 
 --
 
+* LRHTEST(35) a debate date?
+
+--
+
 * [2016-10-29](2016-10-29) (neuro ep)
 
 --
