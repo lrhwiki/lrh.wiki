@@ -47,7 +47,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2016-12-30](2016-12-30) (show ends abruptly - second file?)
 
 ## 2017
-* [2017-01-06](2017-01-06) (nice hole nicole) (evalion interview) (police show up to shotwell)
+* [2017-01-06](2017-01-06) (nice hole nicole) (evalion interview) (assange calls) (police show up to shotwell)
 * [2017-01-13](2017-01-13)
 * [2017-01-22](2017-01-22) (sunday ep, no friday ep)
 * [2017-01-27](2017-01-27) (HWNDU) (Right to Bear Arms)
