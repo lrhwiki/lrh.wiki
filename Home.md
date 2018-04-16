@@ -73,7 +73,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-06-05](2017-06-05) (40 MINUTE BIGMATIX)
 * [2017-06-09](2017-06-09) (FLORIDA MAN 5)
 * [2017-06-10](2017-06-10) (saturday) (hip hop discord ep)
-* [2017-06-16](2017-06-16)
+* [2017-06-16](2017-06-16) (ep is cut off at the end?)
 * [2017-06-24](2017-06-24) (saturday) (jumped by pegboy and diescheiss)
 
 --
