@@ -76,6 +76,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-06-16](2017-06-16) (ep is cut off at the end?)
 * [2017-06-24](2017-06-24) (saturday) (jumped by pegboy and diescheiss)
 * [2017-06-25](2017-06-25) (sunday) (zak zyz talk show)
+* [2017-06-30](2017-06-30) (first $500 tarot ep)
 
 --
 
