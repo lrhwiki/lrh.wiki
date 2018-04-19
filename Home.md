@@ -80,6 +80,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-07-01](2017-07-01) (saturday) (hip hop discord freestyle) (episode mostly missing due to cp)
 * [2017-07-04](2017-07-04) (tuesday) (july 4 special) (most of the ep missing)
 * [2017-07-07](2017-07-07)
+* [2017-07-12](2017-07-12) (wednesday ep)
 
 --
 
