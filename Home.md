@@ -118,3 +118,4 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2018-04-06](2018-04-06) (story time)
 * [2018-04-07](2018-04-07) (saturday ep)
 * [2018-04-13](2018-04-13) (golden toilet) (WW3)
+* [2018-04-20](2018-04-20) (slimer calls in......)
