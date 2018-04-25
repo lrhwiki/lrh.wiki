@@ -84,6 +84,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-07-21](2017-07-21) (slimer gets gat)
 * [2017-07-28](2017-07-28) (deathcon)
 * [2017-07-29](2017-07-29) (shrekwave)
+* [2017-08-04](2017-08-04)
 
 --
 
