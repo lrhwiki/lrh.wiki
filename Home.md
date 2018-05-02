@@ -121,6 +121,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-09-08](2017-09-08) (hurricane special) (show cut off at the end)
 * [2017-09-09](2017-09-09) (ufc)
 * [2017-09-16](2017-09-16) (saturday ep) (tarot tales - the bishop's daughter)
+* [2017-09-22](2017-09-22)
 
 --
 
