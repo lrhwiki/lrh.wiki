@@ -12,6 +12,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 ## approx 2008
 * lrh3.mp3 (s3e3?)
 * lrhtestalpha.f4v (early 2008)
+* lrh-20080216.mp3
+* lrh-20080711.mp3
 
 ## 2010
 * [2010-02-12](2010-02-12) lrh 2-12.wav
