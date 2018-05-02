@@ -118,8 +118,9 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-08-18](2017-08-18) (no show on 11th) (triple ban)
 * [2017-08-25](2017-08-25) (gnaa election)
 * [2017-09-01](2017-09-01) 
-* [2017-09-08](2017-09-08) (hurricane special)
-* [2017-09-09](2017-09-09) (ufc?)
+* [2017-09-08](2017-09-08) (hurricane special) (show cut off at the end)
+* [2017-09-09](2017-09-09) (ufc)
+* [2017-09-16](2017-09-16) (saturday ep)
 
 --
 
