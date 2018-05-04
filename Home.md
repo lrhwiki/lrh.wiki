@@ -125,6 +125,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-09-22](2017-09-22)
 * [2017-09-29](2017-09-29) (seattlecam)
 * [2017-09-30](2017-09-30) (saturday ep) (rap contest)
+* [2017-10-06](2017-10-06) (catfish derby)
 
 --
 
