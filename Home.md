@@ -60,6 +60,10 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 
 --
 
+lrhtest (31) oct/nov???
+
+--
+
 * LRHTEST(35) a debate date? oct 19
 
 --
