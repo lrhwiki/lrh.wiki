@@ -60,7 +60,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 
 --
 
-lrhtest (31) oct/nov???
+lrhtest (31) sep 23?
 
 --
 
