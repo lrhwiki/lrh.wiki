@@ -133,7 +133,7 @@ lrhtest (31) oct/nov???
 * [2017-10-08](2017-10-08) (sunday D&D)
 * [2017-10-13](2017-10-13) (hotel ep)
 * [2017-10-20](2017-10-20) (CHAT COURT mtw vs litup)
-* [2017-10-27](2017-10-27) (NPK IN THE HOSPITAL)
+* [2017-10-27](2017-10-27) (npk in the hospital) (walmart parking lot) (mower dads)
 
 --
 
