@@ -129,7 +129,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-10-08](2017-10-08) (sunday D&D)
 * [2017-10-13](2017-10-13) (hotel ep)
 * [2017-10-20](2017-10-20) (CHAT COURT mtw vs litup)
-* [2017-10-27](2017-10-27) (beginning of ep cut off)
+* [2017-10-27](2017-10-27) (NPK IN THE HOSPITAL)
 
 --
 
