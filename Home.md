@@ -134,6 +134,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-10-13](2017-10-13) (hotel ep)
 * [2017-10-20](2017-10-20) (CHAT COURT mtw vs litup)
 * [2017-10-27](2017-10-27) (npk in the hospital) (walmart parking lot) (mower dads) (mtw doesnt know what a silencer is)
+* [2017-11-03](2017-11-03)
 
 --
 
