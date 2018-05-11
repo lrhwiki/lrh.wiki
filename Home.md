@@ -135,11 +135,9 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-10-20](2017-10-20) (CHAT COURT mtw vs litup)
 * [2017-10-27](2017-10-27) (npk in the hospital) (walmart parking lot) (mower dads) (mtw doesnt know what a silencer is)
 * [2017-11-03](2017-11-03) (chat tier list)
-* [2017-11-07](2017-11-07) (tuesday ep)
-
---
-
-* [2017-11-12](2017-11-12)
+* [2017-11-07](2017-11-07) (just a test)
+* [2017-11-10](2017-11-10) (golden corral)
+* [2017-11-12](2017-11-12) (sunday ep)
 * [2017-11-17](2017-11-17)
 * [2017-11-24](2017-11-24)
 * [2017-12-01](2017-12-01)
