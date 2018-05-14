@@ -170,3 +170,5 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2018-04-20](2018-04-20) (slimer calls in......)
 * [2018-04-27](2018-04-27)
 * [2018-05-04](2018-05-04) (rip slimer)
+* [2018-05-05](2018-05-05) (meep special)
+* [2018-05-11](2018-05-11) (denver and LA)
