@@ -137,7 +137,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-11-03](2017-11-03) (chat tier list)
 * [2017-11-07](2017-11-07) (just a test)
 * [2017-11-10](2017-11-10) (golden corral)
-* [2017-11-12](2017-11-12) (sunday ep) (slimer is angry)
+* [2017-11-12](2017-11-12) (sunday ep) (slimer is angry) (milk shenanigans)
 * [2017-11-17](2017-11-17)
 * [2017-11-24](2017-11-24)
 * [2017-12-01](2017-12-01)
