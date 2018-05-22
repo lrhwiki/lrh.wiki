@@ -96,7 +96,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-03-11](2017-03-11)
 * [2017-03-17](2017-03-17) (no ep on the 24th??) (chunk missing due to obs)
 * [2017-03-31](2017-03-31) (rip shotwell)
-* [2017-04-07](2017-04-07) 
+* [2017-04-07](2017-04-07) (florida man 2)
 * [2017-04-14](2017-04-14) (FLORIDA MAN III) (I KEEEEL FAGGOTS)
 * [2017-04-21](2017-04-21) (vap/thread rap battle) (glowing mexicans) (shoutout to npk first time viewer)
 * [2017-04-28](2017-04-28) (effy calls)
