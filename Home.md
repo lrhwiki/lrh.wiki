@@ -5,7 +5,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 ## undated
 * 3.1.wav
 * 4.wav
-* Copy of ircpredator.wav
+* Copy of ircpredator.wav (mostly blank)
 
 ## approx 2002-2004
 * mp3 eps
@@ -15,6 +15,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * lrhtestalpha.f4v (early 2008)
 * lrh-20080216.mp3
 * lrh-20080711.mp3
+* Copy of lrh412.flv.mp4 (unsure)
 
 ## 2010
 * lrh-20100129.mp3
