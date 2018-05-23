@@ -15,7 +15,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * lrhtestalpha.f4v (early 2008)
 * lrh-20080216.mp3
 * lrh-20080711.mp3
-* Copy of lrh412.flv.mp4 (unsure)
+* Copy of lrh412.flv.mp4 (2008 or 2009 based on youtube page at 50:02)
 
 ## 2010
 * lrh-20100129.mp3
