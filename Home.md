@@ -7,8 +7,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * 4.wav
 * Copy of ircpredator.wav (mostly blank)
 
-## approx 2002-2004
-* mp3 eps
+## approx 2002-2005
+* failyar.wav (mp3 tag says 2005)
 
 ## approx 2008
 * lrh3.mp3 (s3e3?)
