@@ -6,6 +6,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * 3.1.wav
 * 4.wav
 * Copy of ircpredator.wav (mostly blank)
+* frg002.wav
 
 ## approx 2002-2005
 * failyar.wav (mp3 tag says 2005)
