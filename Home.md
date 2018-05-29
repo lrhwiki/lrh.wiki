@@ -8,7 +8,30 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * Copy of ircpredator.wav (mostly blank)
 * frg002.wav
 
-## approx 2002-2005
+## approx 2004
+* l0de radio hour 2 - Racial hate is great!.mp3 (all these Season 1 eps dated 2004)
+* l0de radio Hour 3 - Satan DiKKy Special! OMG LFAO WTF HY.mp3
+* l0de radio hour 4 - DANGERS of the INTERNET.mp3
+* l0de radio hour 5 - If I'm Lyin', I'm Zion! feat Dj Hymie and DJ Wurfelzejuden.mp3
+* l0de radio hour 6 - An illustrated guide to getting laid, you faggots.mp3
+* l0de radio hour 7 - TROLLBUSTERS!.mp3
+* l0de radio hour 8 - $ELLOUT $PECIAL.mp3
+* l0de radio hour 9 - The Square Root of Tranny Jesus.mp3
+* l0de radio hour 10 - Wil Wheaton Extravaganza!.mp3
+* l0de radio hour 11 - HACKED BY CHINEZE!.mp3
+* l0de radio hour 12 - Suicide Special!.mp3
+* l0de radio hour 13 - Jupe our troops! .mp3
+* l0de radio hour 14 - Dr. Ignatious Garboglious.mp3
+* l0de radio hour 15 - Meet the GNAA!_upgrade.mp3
+* l0de radio hour 16 - Nerds at War.mp3
+* l0de radio hour 17 - l0de rodeo hour!.mp3
+* l0de radio hour 18 - Dj Ritalain Prezentz - Fuck da parentz!.mp3
+* l0de radio hour 19 - beg you jew bastard beg.mp3
+* l0de radio hour 20 - Friday night faggot fever.mp3
+* l0de radio hour 21 - LIBERAL CRIME SQUAD!.mp3
+* l0de radio hour 22~1 - You down with WTC, hey you know me!.mp3
+
+## approx 2005
 * failyar.wav (mp3 tag says 2005)
 * failyar2.wav (mp3 tag says 2005)
 
