@@ -12,7 +12,9 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * failyar.wav (mp3 tag says 2005)
 * failyar2.wav (mp3 tag says 2005)
 
-## approx 2008
+## approx 2007-2008
+* ircpredator.wav (mp3 tag says 2007)
+* Copy of ircpredator.wav (mostly blank)
 * lrh3.mp3 (s3e3?)
 * lrhtestalpha.f4v (early 2008)
 * lrh-20080216.mp3
