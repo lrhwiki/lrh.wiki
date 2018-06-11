@@ -55,7 +55,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 
 ## 2014
 * [2014-06-21](2014-06-21) (friday night - saturday morning eps)
-* [2014-06-27](2014-06-27) ?
+* [2014-06-27](2014-06-27)
 * [2014-07-17](2014-07-17) ?
 * [2014-07-18](2014-07-18) ?
 * [2014-07-19](2014-07-19) ? (big ep) (bzb call, guatemalan money laundering)
