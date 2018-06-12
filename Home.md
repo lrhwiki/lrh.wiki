@@ -56,9 +56,9 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 ## 2014
 * [2014-06-21](2014-06-21) (friday night - saturday morning eps)
 * [2014-06-27](2014-06-27) (mtw threatens ddos)
-* [2014-07-17](2014-07-17)
-* [2014-07-18](2014-07-18) ?
-* [2014-07-19](2014-07-19) ? (big ep) (bzb call, guatemalan money laundering)
+* [2014-07-17](2014-07-17) (just LoL)
+* lrh (12).mp4 (corrupt file)
+* [2014-07-19](2014-07-19) (big ep) (bzb call, guatemalan money laundering)
 * [2014-07-25](2014-07-25) ?
 * [2014-07-26](2014-07-26) ?
 * [2014-08-02](2014-08-02) ?
