@@ -61,7 +61,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2014-07-19](2014-07-19) (sexual deviants of the world unite and fuck) (big ep) (bzb call, guatemalan money laundering)
 * [2014-07-25](2014-07-25)
 * [2014-08-01](2014-08-01) (effy calls)
-* [2014-08-09](2014-08-09) ?
+* [2014-08-08](2014-08-08)
 * [2014-08-16](2014-08-16) ?
 * [2014-08-21](2014-08-21) ?
 * [2014-08-29](2014-08-29) ?
