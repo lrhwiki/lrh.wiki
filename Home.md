@@ -48,7 +48,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 
 ## 2010
 * lrh-20100129.mp3
-* [2010-02-05](2010-02-05) (missing file? apparently a really good video ep)
+* [2010-02-05](2010-02-05) (missing file? apparently a really good video ep. hipsters go to a chinese lady's house. l0de talks about it at the beginning of the next ep)
 * [2010-02-12](2010-02-12)
 
 ## 2011
