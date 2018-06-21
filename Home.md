@@ -52,7 +52,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2010-02-12](2010-02-12)
 
 ## 2011
-* [2011-03-18](2011-03-18)
+* [2011-03-18](2011-03-18) (the origin of the solaris operating system)
 
 ## 2014
 * [2014-06-21](2014-06-21) (friday night - saturday morning eps)
