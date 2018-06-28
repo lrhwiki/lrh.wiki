@@ -45,6 +45,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * Copy of lrh412.flv.mp4 (2008 or 2009 based on youtube page at 50:02) (mtw calls and threatens l0de) (s5 beta)
 * Copy of lrh4123.0.mp4 (same day?) (matthew gore calls)
 * LRH - DON'T TAZE ME BRO.wav (mp3 tag says 2007)
+* lrh 10.wav
 
 ## 2010
 * lrh-20100129.mp3
