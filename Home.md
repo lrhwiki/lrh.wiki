@@ -47,6 +47,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * LRH - DON'T TAZE ME BRO.wav (mp3 tag says 2007)
 * lrh 10.wav (mp3 tag says 2008) (cohost)
 * lrh 10-27.wav (mp3 tag says 2007)
+* LRH Africa special.wav (mp3 tag says 2007)
 
 ## 2010
 * lrh-20100129.mp3
