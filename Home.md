@@ -78,6 +78,10 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 
 --
 
+* [2014-10-17](2014-10-17) (unsure of date - possible saturday ep)
+
+--
+
 * [2014-11-21](2014-11-21) ? LRH2014-11-21-2223-42.mp4 etc
 
 ## 2015
