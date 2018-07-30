@@ -8,7 +8,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * frg002.wav
 
 ## approx 2004
-* lrh1.wav (mp3 tag says 2004)
+* lrh1.wav (2004-09-10)
 * l0de radio hour 2 - Racial hate is great!.mp3 (all these Season 1 eps dated 2004)
 * l0de radio Hour 3 - Satan DiKKy Special! OMG LFAO WTF HY.mp3
 * l0de radio hour 4 - DANGERS of the INTERNET.mp3
