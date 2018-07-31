@@ -43,13 +43,11 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * lrh 10-27.wav (mp3 tag says 2007)
 * LRH Africa special.wav (mp3 tag says 2007)
 * lrh s2e2.mp3 lrh s2e2.wav (mp3 tag says 2007)
-
 * lrh3.mp3 (s3e3?) (mp3 tag says 2008)
 * lrhtestalpha.f4v (early 2008)
 * lrh 10.wav (mp3 tag says 2008) (cohost)
 * lrh-20080216.mp3
 * lrh-20080711.mp3
-
 * Copy of lrh412.flv.mp4 (2008 or 2009 based on youtube page at 50:02) (mtw calls and threatens l0de) (s5 beta)
 * Copy of lrh4123.0.mp4 (same day?) (matthew gore calls)
 
