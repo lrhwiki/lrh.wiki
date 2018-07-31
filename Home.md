@@ -50,6 +50,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * lrh 10-27.wav (mp3 tag says 2007)
 * LRH Africa special.wav (mp3 tag says 2007)
 * lrh s2e2.mp3 lrh s2e2.wav (mp3 tag says 2007)
+* lrh3.mp3 (mp3 tag says 2008)
 
 ## 2010
 * lrh-20100129.mp3
