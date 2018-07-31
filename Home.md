@@ -39,7 +39,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 ## approx 2007-2008
 * ircpredator.wav (mp3 tag says 2007)
 * Copy of ircpredator.wav (mostly blank)
-* lrh3.mp3 (s3e3?)
+* lrh3.mp3 (s3e3?) (mp3 tag says 2008)
 * lrhtestalpha.f4v (early 2008)
 * lrh-20080216.mp3
 * lrh-20080711.mp3
@@ -50,7 +50,6 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * lrh 10-27.wav (mp3 tag says 2007)
 * LRH Africa special.wav (mp3 tag says 2007)
 * lrh s2e2.mp3 lrh s2e2.wav (mp3 tag says 2007)
-* lrh3.mp3 (mp3 tag says 2008)
 
 ## 2010
 * lrh-20100129.mp3
