@@ -44,7 +44,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * LRH Africa special.wav (mp3 tag says 2007)
 * lrh s2e2.mp3 lrh s2e2.wav (mp3 tag says 2007)
 * lrhtestalpha.f4v (early 2008)
-* lrh3.mp3 (s3e3?) (mp3 tag says 2008) (dj a-train cohost)
+* lrh3.mp3 lrh3.wav (s3e3?) (mp3 tag says 2008) (dj a-train cohost)
 * lrh 10.wav (mp3 tag says 2008) (cohost)
 * lrh-20080216.mp3
 * lrh-20080711.mp3
