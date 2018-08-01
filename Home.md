@@ -57,6 +57,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2010-02-12](2010-02-12)
 
 ## 2011
+* [2011-02-04](2011-02-04)
 * [2011-03-18](2011-03-18) (the origin of the solaris operating system)
 * [2011-04-15](2011-04-15) (partial recording?)
 * [2011-05-06](2011-05-06) (check files inside)
