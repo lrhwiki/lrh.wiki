@@ -29,6 +29,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * l0de radio hour 19 - beg you jew bastard beg.mp3
 * l0de radio hour 20 - Friday night faggot fever.mp3
 * l0de radio hour 21 - LIBERAL CRIME SQUAD!.mp3
+* LRH21.wav (same as s1e21 - but longer although beginning and end are the same)
 * l0de radio hour 22~1 - You down with WTC, hey you know me!.mp3
 * lrh1.wav (2004-09-10) (same as 22~1 ep above)
 
@@ -56,6 +57,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * LRH-11-28.wav (mp3 tag says 2008) (l0de's dad kills phil ochs)
 
 ## 2010
+* lrh52.0.flv (modified date 2010-01-02)
+* lrh52.0.flv.mp4 (same as lrh52.0.flv?? file can't be played)
 * lrh-20100129.mp3
 * [2010-02-05](2010-02-05) (missing file? apparently a really good video ep. hipsters go to a chinese lady's house. l0de talks about it at the beginning of the next ep)
 * [2010-02-12](2010-02-12)
