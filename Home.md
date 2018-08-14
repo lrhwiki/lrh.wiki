@@ -92,7 +92,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 
 --
 * [2014-11-10](2014-11-10) (monday) (small test stream) (contains tons of l0de dox)
-* [2014-11-21](2014-11-21) ? LRH2014-11-21-2223-42.mp4 etc
+* [2014-11-21](2014-11-21)
 
 ## 2015
 * [2015-02-06](2015-02-06)
