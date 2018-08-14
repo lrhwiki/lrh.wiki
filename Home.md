@@ -241,3 +241,4 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2018-07-20](2018-07-20) (COOTER HICKS)
 * [2018-07-26](2018-07-26) (thursday ep)
 * [2018-08-03](2018-08-03) (NO FILE)
+* [2018-08-10](2018-08-10) (NO FILE) (DEATHCON)
