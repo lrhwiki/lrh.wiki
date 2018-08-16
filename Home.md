@@ -107,6 +107,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2015-09-18](2015-09-18)
 * [2015-09-26](2015-09-26) (test - saturday)
 * [2015-09-27](2015-09-27) (30gb corrupt file - sunday)
+* [2015-12-14](2015-12-14) (very short test, monday)
+* [2015-12-20](2015-12-20) (24gb corrupt file, sunday)
 
 ## 2016
 * [2016-02-14](2016-02-14) (effy plays guitar)
