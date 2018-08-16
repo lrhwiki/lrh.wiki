@@ -105,7 +105,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2015-07-25](2015-07-25) (short test recording)
 * [2015-08-14](2015-08-14)
 * [2015-09-18](2015-09-18)
-* [2015-09-25](2015-09-25) (audio problem?)
+* [2015-09-26](2015-09-26) (test)
 
 ## 2016
 * [2016-02-14](2016-02-14) (effy plays guitar)
