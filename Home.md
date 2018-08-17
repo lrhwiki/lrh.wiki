@@ -113,7 +113,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 ## 2016
 * [2016-02-06](2016-02-06) (saturday)
 * [2016-02-09](2016-02-09) (tuesday) (just fucking LoL)
-* [2016-02-14](2016-02-14) (sunday afternoon) (mostly LoL) (effy plays guitar 1:17:47)
+* [2016-02-14](2016-02-14) (sunday afternoon) (mostly LoL) (effy plays guitar 1:17:47, 2:01:35)
 
 --
 
