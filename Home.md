@@ -115,7 +115,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2016-02-09](2016-02-09) (tuesday) (just fucking LoL)
 * [2016-02-14](2016-02-14) (sunday afternoon) (mostly LoL) (effy plays guitar 1:17:47, 2:01:35)
 * [2016-02-15](2016-02-15) (just fucking LoL)
-* [2016-03-06](2016-03-06) (sunday afternoon) (RAPAXORIS)
+* [2016-03-06](2016-03-06) (sunday afternoon) (RAPAXORIS test)
+* [2016-04-08](2016-04-08)
 
 --
 
