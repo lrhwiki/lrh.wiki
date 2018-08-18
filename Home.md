@@ -118,7 +118,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2016-03-06](2016-03-06) (sunday afternoon) (RAPAXORIS test)
 * [2016-04-08](2016-04-08)
 * [2016-04-16](2016-04-16) (saturday ep)
-* [2016-04-22](2016-04-22)
+* [2016-04-22](2016-04-22) (phonebanking for hillary)
 
 --
 
