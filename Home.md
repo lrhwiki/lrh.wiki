@@ -120,6 +120,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2016-04-16](2016-04-16) (saturday ep)
 * [2016-04-22](2016-04-22) (phonebanking for hillary)
 * [2016-05-07](2016-05-07) (saturday ep)
+* [2016-05-20](2016-05-20)
 
 --
 
