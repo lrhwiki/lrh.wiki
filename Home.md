@@ -125,29 +125,12 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2016-07-22](2016-07-22) (missing first part of show)
 * [2016-08-26](2016-08-26) (FLORIDA MAN #1) (Al Fontaine) (hallway hooker) (vending machine)
 * [2016-08-28](2016-08-28) (sunday discord thing? possibly from 08-16)
-
---
-
 * [2016-09-03](2016-09-03) (fake ruckuz fight) (THE NICK EP)
-
---
-
 * lrhtest (31) sep 23?
-
---
-
 * LRHTEST(35) a debate date? oct 19
-
---
-
 * [2016-10-29](2016-10-29) (neuro ep) (darkmage rap)
-
---
-
+* [2016-11-08](2016-11-08) (election night)
 * [2016-11-25](2016-11-25) (those kids on the shotwell cam)
-
---
-
 * [2016-12-19](2016-12-19) (LoL only, maybe a couple cl calls)
 * [2016-12-21](2016-12-21) (LoL only, maybe a couple cl calls)
 * [2016-12-23](2016-12-23) (effy calls)
