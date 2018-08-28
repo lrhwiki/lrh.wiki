@@ -134,6 +134,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2016-11-16](2016-11-16) (fucked up 33gb flv file, probably not a show)
 * [2016-11-18](2016-11-18) (those kids on the shotwell cam)
 * [2016-11-25](2016-11-25) (julian assange calls)
+* [2016-12-02](2016-12-02)
 * [2016-12-19](2016-12-19) (LoL only, maybe a couple cl calls)
 * [2016-12-21](2016-12-21) (LoL only, maybe a couple cl calls)
 * [2016-12-23](2016-12-23) (effy calls)
