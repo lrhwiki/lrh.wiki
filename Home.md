@@ -58,6 +58,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * lrh4123.f4v
 * lrh412.0.f4v (modified date sunday 2009-07-26 1:19am)
 * LRH-11-28.wav (mp3 tag says 2008) (l0de's dad kills phil ochs)
+* lrhlqabor.wav (mp3 tag says 2008)
 
 ## 2010
 * lrh52.0.flv (modified date 2010-01-02) (gnaa 2010 elections)
