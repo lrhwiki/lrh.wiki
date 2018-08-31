@@ -92,6 +92,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 --
 
 * [2014-10-17](2014-10-17) (unsure of date - possible saturday ep)
+* [2014-10-21](2014-10-21) (unsure of date - using media tag, tuesday)
 
 --
 * [2014-11-10](2014-11-10) (monday) (small test stream) (contains tons of l0de dox)
@@ -160,6 +161,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-03-11](2017-03-11)
 * [2017-03-17](2017-03-17) (chunk missing due to obs)
 * [2017-03-24](2017-03-24)
+* LRHPROMO.wav 2018-03-29
 * [2017-03-31](2017-03-31) (rip shotwell)
 * [2017-04-07](2017-04-07) (florida man 2) (EFFY CALLS) (missing the end of the show)
 * [2017-04-14](2017-04-14) (FLORIDA MAN III) (I KEEEEL FAGGOTS)
