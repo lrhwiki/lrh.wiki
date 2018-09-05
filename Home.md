@@ -33,6 +33,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * l0de radio hour 22~1 - You down with WTC, hey you know me!.mp3
 * lrh1.wav (2004-09-10) (same as 22~1 ep above)
 * LRHS2E1 - The Electric Jew-A.I.D.S. Presidential Debate.mp3
+* LRHS2E2 - ZOMBIE HITLER CRAVES VOTES.mp3
 
 ## approx 2005
 * failyar.wav (mp3 tag says 2005)
