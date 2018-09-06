@@ -35,6 +35,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * LRHS2E1 - The Electric Jew-A.I.D.S. Presidential Debate.mp3
 * LRHS2E2 - ZOMBIE HITLER CRAVES VOTES.mp3
 * LRHS2E3 - REGGAY ADVICE.mp3
+* LRHS2E4 - FREE2IRC.mp3
 
 ## approx 2005
 * failyar.wav (mp3 tag says 2005)
