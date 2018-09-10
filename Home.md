@@ -105,14 +105,10 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2014-08-29](2014-08-29) (DEATH CAM)
 * [2014-09-05](2014-09-05)
 * [2014-09-12](2014-09-12) (one corrupt file)
-
---
-
 * [2014-10-17](2014-10-17) (unsure of date - possible saturday ep)
 * [2014-10-21](2014-10-21) (unsure of date - using media tag, tuesday) (this feels like a duplicate of something)
-
---
 * [2014-11-10](2014-11-10) (monday) (small test stream) (contains tons of l0de dox)
+* [2014-11-14](2014-11-14)
 * [2014-11-21](2014-11-21)
 * [2014-11-28](2014-11-28)
 
