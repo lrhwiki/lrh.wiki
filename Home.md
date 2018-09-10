@@ -6,6 +6,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * 3.1.wav
 * 4.wav
 * frg002.wav
+* lrhss.wav
 
 ## approx 2004
 
