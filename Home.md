@@ -141,6 +141,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2016-06-03](2016-06-03) (muhammad ali dies)
 * [2016-06-10](2016-06-10)
 * [2016-06-17](2016-06-17)
+* [2016-06-24](2016-06-24)
 * [2016-07-22](2016-07-22) (might be missing first part of show but found some files)
 * [2016-08-26](2016-08-26) (FLORIDA MAN #1) (Al Fontaine) (hallway hooker) (vending machine)
 * [2016-08-28](2016-08-28) (sunday discord thing? possibly from 08-16)
