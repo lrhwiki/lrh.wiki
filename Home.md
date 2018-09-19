@@ -147,6 +147,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2016-07-30](2016-07-30) (saturday) (dwaine battles slimer's demons)
 * [2016-08-05](2016-08-05)
 * [2016-08-13](2016-08-13) (saturday ep)
+* [2016-08-19](2016-08-19) (FILE CAN'T BE OPENED)
 * [2016-08-26](2016-08-26) (FLORIDA MAN #1) (Al Fontaine) (hallway hooker) (vending machine)
 * [2016-08-28](2016-08-28) (sunday discord thing? possibly from 08-16)
 * [2016-09-03](2016-09-03) (fake ruckuz fight) (THE NICK EP)
