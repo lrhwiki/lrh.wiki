@@ -154,6 +154,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2016-09-09](2016-09-09) (FBI!) (end of episode cut off)
 * [2016-09-16](2016-09-16)
 * [2016-09-23](2016-09-23)
+* [2016-09-30](2016-09-30)
 * LRHTEST(35) a debate date? oct 19
 * [2016-10-29](2016-10-29) (neuro ep) (darkmage rap)
 * [2016-11-08](2016-11-08) (tuesday - election night)
