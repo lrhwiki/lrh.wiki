@@ -158,7 +158,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2016-10-09](2016-10-09) (sunday, 2nd presidential debate)
 * [2016-10-14](2016-10-14) (dabguy's first call @ 42m, 1:12m)
 * [2016-10-19](2016-10-19) (wednesday, 3rd and final presidential debate)
-* [2016-10-29](2016-10-29) (neuro ep) (darkmage rap)
+* [2016-10-28](2016-10-28) (neuro ep) (darkmage rap)
 * [2016-11-08](2016-11-08) (tuesday - election night)
 * [2016-11-11](2016-11-11)
 * [2016-11-16](2016-11-16) (fucked up 33gb flv file, probably not a show)
