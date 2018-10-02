@@ -76,6 +76,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
   * LRHS5E1 - HOW TO MAKE FRIENDS AND IMPREGNATE PEOPLE, A JTV USERS MANUAL PART JEW.mp4
   * LRHS5E1 - HOW TO MAKE FRIENDS AND IMPREGNATE PEOPLE, A JTV USERS MANUAL.mp4
   * lrhs5e1.f4v
+  * LRHTEST2.mp4
 
 ## 2010
 * lrh52.0.flv (modified date 2010-01-02) (gnaa 2010 elections)
