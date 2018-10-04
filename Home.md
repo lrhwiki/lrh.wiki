@@ -41,6 +41,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
   * season 2 episode 3.mp3
   * season 2 episode 3.wav
 * LRHS2E4 - FREE2IRC.mp3
+  * season 2 episode 4.mp3
+  * season 2 episode 4.wav
 * LRHS2E5 - MERRY KIKEMAS YOU GODDAMN JEWS!.mp3
 * LRHS2E6 - AMERICAN ARSON - DIY.mp3
 * LRHS2E7 - THE LAST l0de RADIO HOUR EVER.mp3
