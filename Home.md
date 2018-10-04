@@ -33,7 +33,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * LRH21.wav (same as s1e21 - but longer although beginning and end are the same)
 * l0de radio hour 22~1 - You down with WTC, hey you know me!.mp3
 * lrh1.wav (2004-09-10) (same as 22~1 ep above)
-* LRHS2E1 - The Electric Jew-A.I.D.S. Presidential Debate.mp3
+* LRHS2E1 - The Electric Jew-A.I.D.S. Presidential Debate.mp3 season 2 episode 1.wav
 * LRHS2E2 - ZOMBIE HITLER CRAVES VOTES.mp3
 * LRHS2E3 - REGGAY ADVICE.mp3
 * LRHS2E4 - FREE2IRC.mp3
