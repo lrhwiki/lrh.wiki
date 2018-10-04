@@ -38,6 +38,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * LRHS2E2 - ZOMBIE HITLER CRAVES VOTES.mp3
   * season 2 episode 2.wav
 * LRHS2E3 - REGGAY ADVICE.mp3
+  * season 2 episode 3.mp3
+  * season 2 episode 3.wav
 * LRHS2E4 - FREE2IRC.mp3
 * LRHS2E5 - MERRY KIKEMAS YOU GODDAMN JEWS!.mp3
 * LRHS2E6 - AMERICAN ARSON - DIY.mp3
