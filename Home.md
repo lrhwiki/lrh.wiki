@@ -44,7 +44,10 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
   * season 2 episode 4.mp3
   * season 2 episode 4.wav
 * LRHS2E5 - MERRY KIKEMAS YOU GODDAMN JEWS!.mp3
+  * season 2 episode 5.mp3
 * LRHS2E6 - AMERICAN ARSON - DIY.mp3
+  * season 2 episode 6.mp3
+  * season 2 episode 6.wav
 * LRHS2E7 - THE LAST l0de RADIO HOUR EVER.mp3
 * LRHS2E8 - RIP KLERCK - MORE LIKE GET YA DICK JERKED.mp3
 * LRHS3E3 - HOW DO I SHOT UP MY SCHOOL.mp3 (unknown date!)
