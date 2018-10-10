@@ -55,6 +55,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
   * season 2 episode 7.mp3
   * season 2 episode 7.wav
 * LRHS2E8 - RIP KLERCK - MORE LIKE GET YA DICK JERKED.mp3
+  * season 2 episode 8.wav
+* season 2 episode 9.wav
 * LRHS3E3 - HOW DO I SHOT UP MY SCHOOL.mp3 (unknown date!)
 
 ## approx 2005
