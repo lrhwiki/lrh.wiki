@@ -71,7 +71,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * LRH Africa special.wav (mp3 tag says 2007)
 * lrh s2e2.mp3 lrh s2e2.wav (mp3 tag says 2007)
 * peaceindamiddleast.wav (mp3 tag says 2007)
-* Sound 1.wav (mp3 tag says 2007)
+* Sound 1.wav (mp3 tag says 2007) (prison spectacular)
 * Sound 12.wav (mp3 tag says 2008)
 * Sound 13.wav (mp3 tag says 2008)
 * lrhtestalpha.f4v (early 2008)
