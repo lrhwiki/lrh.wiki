@@ -22,7 +22,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * l0de radio hour 11 - HACKED BY CHINEZE!.mp3
 * l0de radio hour 12 - Suicide Special!.mp3
 * l0de radio hour 13 - Jupe our troops! .mp3
-* l0de radio hour 14 - Dr. Ignatious Garboglious.mp3
+* l0de radio hour 14 - Dr. Ignatious Garboglious.mp3 (2004-07-01)
 * l0de radio hour 15 - Meet the GNAA!_upgrade.mp3
 * l0de radio hour 16 - Nerds at War.mp3
 * l0de radio hour 17 - l0de rodeo hour!.mp3
