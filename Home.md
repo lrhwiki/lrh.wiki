@@ -31,7 +31,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * l0de radio hour 20 - Friday night faggot fever.mp3
 * l0de radio hour 21 - LIBERAL CRIME SQUAD!.mp3
 * LRH21.wav (same as s1e21 - but longer although beginning and end are the same)
-* l0de radio hour 22~1 - You down with WTC, hey you know me!.mp3
+* l0de radio hour 22~1 - You down with WTC, hey you know me!.mp3 (2004-09-10)
 * lrh1.wav (2004-09-10) (same as 22~1 ep above)
 * LRHS2E1 - The Electric Jew-A.I.D.S. Presidential Debate.mp3
   * season 2 episode 1.wav
