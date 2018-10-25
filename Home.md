@@ -226,7 +226,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * NEW INTRO 2017-06-07 LRHINTRO.mp4
 * [2017-06-09](2017-06-09) (FLORIDA MAN 5)
 * [2017-06-10](2017-06-10) (saturday) (hip hop discord ep)
-* [2017-06-16](2017-06-16) (ep is cut off at the end?)
+* [2017-06-16](2017-06-16) (ep is cut off at the end?) (brainwash cafe, corrola) (shots fired outside l0dehouse)
 * [2017-06-24](2017-06-24) (saturday) (jumped by pegboy and diescheiss)
 * [2017-06-25](2017-06-25) (sunday) (zak zyz talk show)
 * [2017-06-30](2017-06-30) (first $500 tarot ep) (sloth shoots his dog)
