@@ -260,7 +260,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-11-10](2017-11-10) (golden corral)
 * [2017-11-12](2017-11-12) (sunday ep) (slimer is angry) (milk shenanigans)
 * [2017-11-17](2017-11-17) (interesting cl callers)
-* [2017-11-24](2017-11-24)
+* [2017-11-24](2017-11-24) (ice poseidon in fl)
 * [2017-12-01](2017-12-01)
 * [2017-12-03](2017-12-03) (Sunday)
 * [2017-12-08](2017-12-08)
