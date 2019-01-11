@@ -3,14 +3,16 @@ Welcome to the lrh wiki!
 HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 
 ## undated
+####  HERE: 4
+####  TOTAL: 4
 * 3.1.wav
 * 4.wav
 * frg002.wav
 * lrhss.wav (duplicate of something else?) (possibly 2007 - virginia tech shooting mentioned @41:00)
 
-####  TOTAL: 4
-
 ## approx 2004
+####  HERE: 33
+####  TOTAL: 37
 
 * l0de radio hour 2 - Racial hate is great!.mp3 (all these Season 1 eps dated 2004)
 * l0de radio Hour 3 - Satan DiKKy Special! OMG LFAO WTF HY.mp3
@@ -62,10 +64,14 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * LRHS3E3 - HOW DO I SHOT UP MY SCHOOL.mp3 (unknown date!)
 
 ## approx 2005
+####  HERE: 1
+####  TOTAL: 38
 * failyar.wav (mp3 tag says 2005)
 * failyar2.wav (mp3 tag says 2005)
 
 ## approx 2007-2008
+####  HERE: 20
+####  TOTAL: 58
 * ircpredator.wav (mp3 tag says 2007)
 * Copy of ircpredator.wav (mostly blank)
 * LRH - DON'T TAZE ME BRO.wav (mp3 tag says 2007)
@@ -93,6 +99,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * lrhlqabor.wav (mp3 tag says 2008)
 
 ## 2009
+####  HERE: 2
+####  TOTAL: 60
 * 2009-08-14 LRHS05E01
   * LRHS5E1 - HOW TO MAKE FRIENDS AND IMPREGNATE PEOPLE, A JTV USERS MANUAL PART I.mp4
   * LRHS5E1 - HOW TO MAKE FRIENDS AND IMPREGNATE PEOPLE, A JTV USERS MANUAL PART JEW.mp4
@@ -101,6 +109,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
   * LRHTEST2.mp4
 
 ## 2010
+####  HERE: 4
+####  TOTAL: 64
 * lrh52.0.flv (modified date 2010-01-02) (gnaa 2010 elections)
 * lrh52.0.flv.mp4 (same as lrh52.0.flv?? file can't be played)
 * lrh-20100129.mp3
@@ -108,12 +118,16 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2010-02-12](2010-02-12)
 
 ## 2011
+####  HERE: 4
+####  TOTAL: 68
 * [2011-02-04](2011-02-04)
 * [2011-03-18](2011-03-18) (the origin of the solaris operating system)
 * [2011-04-15](2011-04-15) (partial recording?)
 * [2011-05-06](2011-05-06) (check files inside)
 
 ## 2014
+####  HERE: 20
+####  TOTAL: 88
 * lrh.mp4 (exact date unknown, possibly june 20) (fucked up file only a few minutes long)
 * [2014-06-21](2014-06-21) (friday night - saturday morning eps)
 * [2014-06-27](2014-06-27) (mtw threatens ddos)
@@ -136,6 +150,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2014-11-28](2014-11-28)
 
 ## 2015
+####  HERE: 15
+####  TOTAL: 103
 * [2015-01-25](2015-01-25) (just LoL)
 * [2015-02-06](2015-02-06)
 * [2015-02-27](2015-02-27)
@@ -153,6 +169,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2015-12-20](2015-12-20) (24gb corrupt file, sunday)
 
 ## 2016
+####  HERE: 43
+####  TOTAL: 146
 * [2016-02-06](2016-02-06) (saturday)
 * [2016-02-09](2016-02-09) (tuesday) (just fucking LoL)
 * [2016-02-14](2016-02-14) (sunday afternoon) (mostly LoL) (effy plays guitar 1:17:47, 2:01:35)
@@ -198,6 +216,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2016-12-30](2016-12-30) (show ends abruptly - second file?)
 
 ## 2017
+####  HERE: 71
+####  TOTAL: 217
 * [2017-01-06](2017-01-06) (nice hole nicole) (evalion interview) (assange calls) (police show up to shotwell)
 * [2017-01-13](2017-01-13)
 * [2017-01-22](2017-01-22) (sunday ep, no friday ep)
@@ -273,6 +293,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-12-31](2017-12-31) (Sunday, on the road)
 
 ## 2018
+####  HERE: 59
+####  TOTAL: 276
 * [2018-01-05](2018-01-05)
 * [2018-01-06](2018-01-06) (Saturday)
 * [2018-01-12](2018-01-12)
@@ -333,4 +355,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2018-12-31](2018-12-31) (newyear special)
 
 ## 2018
+####  HERE: -
+####  TOTAL: -
 * [2019-01-06](2019-01-06) (sunday)
+COUNT: 1
+TOTAL: 277
