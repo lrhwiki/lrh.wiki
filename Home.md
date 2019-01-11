@@ -8,6 +8,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * frg002.wav
 * lrhss.wav (duplicate of something else?) (possibly 2007 - virginia tech shooting mentioned @41:00)
 
+####  TOTAL: 4
+
 ## approx 2004
 
 * l0de radio hour 2 - Racial hate is great!.mp3 (all these Season 1 eps dated 2004)
