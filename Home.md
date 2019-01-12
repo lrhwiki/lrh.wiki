@@ -358,7 +358,4 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 ####  HERE: -
 ####  TOTAL: -
 * [2019-01-06](2019-01-06) (sunday)
-
-COUNT: 1
-
-TOTAL: 277
+* [2019-01-11](2019-01-11) #278 ddos king ascii and remix contest
