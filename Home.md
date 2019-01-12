@@ -358,4 +358,5 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 ####  HERE: -
 ####  TOTAL: -
 * [2019-01-06](2019-01-06) (sunday)
+* started numbering eps from here mostly made up but actually made an attempt to count including missed eps
 * [2019-01-11](2019-01-11) #278 ddos king ascii and remix contest
