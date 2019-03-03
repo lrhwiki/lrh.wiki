@@ -360,3 +360,8 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2019-01-06](2019-01-06) (sunday)
 * started numbering eps from here mostly made up but actually made an attempt to count including missed eps
 * [2019-01-11](2019-01-11) #278 ddos king ascii and remix contest
+* [2019-01-18](2019-01-18)
+* [2019-01-25](2019-01-25)
+* [2019-02-01](2019-02-01)
+* [2019-02-08](2019-02-08)
+* [2019-02-15](2019-02-15)
