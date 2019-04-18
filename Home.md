@@ -195,7 +195,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2016-08-28](2016-08-28) (sunday discord thing? possibly from 08-16)
 * [2016-09-02](2016-09-02) (fake ruckuz fight) (THE NICK EP)
 * [2016-09-09](2016-09-09) (FBI!) (end of episode cut off)
-* [2016-09-16](2016-09-16) (THE BLACK DIAMOND EXPRESS TRAIN TO HELL) (transcendance) (dmx has his 15th kid)
+* [2016-09-16](2016-09-16) (THE BLACK DIAMOND EXPRESS TRAIN TO HELL) (RMS story) (transcendance) (dmx has his 15th kid)
 * [2016-09-23](2016-09-23)
 * [2016-09-30](2016-09-30) (sloth pisses on a horse)
 * [2016-10-09](2016-10-09) (sunday, 2nd presidential debate)
