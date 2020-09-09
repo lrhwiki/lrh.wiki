@@ -269,7 +269,7 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2017-09-09](2017-09-09) (ufc)
 * [2017-09-15](2017-09-15)
 * [2017-09-16](2017-09-16) (saturday ep) (tarot tales - the bishop's daughter)
-* [2017-09-22](2017-09-22)
+* [2017-09-22](2017-09-22) (the beginning of paula - 6 hour slimer hotel episode
 * [2017-09-29](2017-09-29) (seattlecam)
 * [2017-09-30](2017-09-30) (saturday ep) (rap contest)
 * [2017-10-06](2017-10-06) (catfish derby)
