@@ -125,6 +125,13 @@ HELPFUL LINKS http://web.archive.org/web/20070208182411/http://www.l0de.com:80/
 * [2011-04-15](2011-04-15) (partial recording?)
 * [2011-05-06](2011-05-06) (check files inside)
 
+## 2012
+#### HERE: not counted
+#### TOTAL: skipped
+
+* LRH2012-01-20.flv
+* LRH2012-01-20.2.flv
+
 ## 2014
 ####  HERE: 20
 ####  TOTAL: 88
